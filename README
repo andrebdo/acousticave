@@ -1,0 +1,54 @@
+AcousticAVE
+
+AcousticAVE (libaave) is a 3D auralisation library.
+Given a model of a room, the positions of the sound sources,
+the position and head orientation of the listener, and the
+anechoic audio stream of each sound source, libaave produces
+the 3D binaural stereo soundfield that would be heard by
+that listener in that virtual environment.
+
+libaave supports moving sound sources and listener, and can be
+used for auralisation of interactive virtual reality environments,
+usually in combination with a 3D graphics visualisation library.
+
+libaave performs in real-time, for virtual rooms of some complexity
+(number of surfaces) and some order of sound reflections
+(configured by the user), where the total number of sounds
+depend on the processor used. Some benchmarks:
+- Intel Atom N2600 1.6GHz: 66 sounds
+- Intel Xeon 2GHz: 89 sounds
+- AMD Opteron 248 2.2GHz: 193 sounds
+
+Contents
+
+- libaave: source code of the AcousticAVE (libaave) auralisation library.
+- demo-qt: demo application in QT that uses libaave with an IMU.
+
+Compiling
+
+libaave is implemented in ANSI C and does not depend on any external
+library, so it is fairly portable (it is known to work on GNU/Linux
+and Microsoft Windows systems, but should also work on any other
+platform with an ANSI C compiler):
+1. cd libaave
+2. make
+
+Documentation
+
+The main source of documentation is the libaave/aave.h header file.
+The libaave/doc/ directory contains additional files to generate
+HTML and PDF versions of the libaave documentation, using doxygen.
+The libaave/examples/ directory contains usage examples of libaave.
+
+License
+
+libaave is distributed under the terms of the GNU General Public License
+as published by the Free Software Foundation, either version 3 of the License,
+which is in the COPYING file, or (at your option) any later version.
+
+Acknowledgements
+
+The development of libaave was funded by the Portuguese Government
+through FCT (Fundacao para a Ciencia e a Tecnologia) as part of the project
+AcousticAVE: Auralisation Models and Applications for Virtual Reality Environments
+(PTDC/EEA-ELC/112137/2009).
